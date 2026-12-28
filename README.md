@@ -19,7 +19,6 @@ Si dos estudiantes ven libre la Sala 01 a las 10:00, ambos pueden solicitarla. E
 - [Código fuente](01_Codigo_fuente/). Incluye el contrato Slice, el [servidor](01_Codigo_fuente/Server.cpp), el [cliente](01_Codigo_fuente/client.py), la [prueba de concurrencia](01_Codigo_fuente/prueba_concurrencia.py) y los archivos generados para C++ y Python.
 - [Modelamiento](02_Modelamiento/). Reúne los [tres requisitos](02_Modelamiento/Requerimientos_funcionales.docx), los [casos de uso](02_Modelamiento/Diagrama_casos_de_uso.png) y el [diagrama de clases](02_Modelamiento/Diagrama_de_clases.png). Los originales de los diagramas están en [Editables](02_Modelamiento/Editables/).
 - [Evidencias](03_Evidencias/). Las capturas se agrupan en [desarrollo](03_Evidencias/Desarrollo/), [código](03_Evidencias/Codigo_fuente/), [ejecución](03_Evidencias/Ejecucion/) y [concurrencia](03_Evidencias/Concurrencia/).
-- [Informe final en PDF](04_Informe/Informe_ReservaLab.pdf). También está disponible en [Word](04_Informe/Informe_ReservaLab.docx) y [LaTeX](04_Informe/LaTeX/Informe_ReservaLab.tex).
 
 ## Ejecutar ReservaLab
 
