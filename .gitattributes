@@ -1,0 +1,14 @@
+* text=auto
+*.ice text eol=lf
+*.py text eol=lf
+*.cpp text eol=lf
+*.h text eol=lf
+*.md text eol=lf
+*.tex text eol=lf
+*.png binary
+*.docx binary
+*.pdf binary
+01_Codigo_fuente/Reservas.cpp linguist-generated=true
+01_Codigo_fuente/Reservas.h linguist-generated=true
+01_Codigo_fuente/Reservas_ice.py linguist-generated=true
+01_Codigo_fuente/ReservaLab/__init__.py linguist-generated=true

@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1032" height="638" viewBox="0 0 1032 638" role="img" aria-labelledby="titulo descripcion">
+  <title id="titulo">ReservaLab. Diagrama de clases</title>
+  <desc id="descripcion">ServicioReservas gestiona uno o más bloques de una jornada. Cada bloque tiene cero o una reserva activa. Una reserva corresponde a un bloque y registra el ID del estudiante. El bloque está disponible cuando no tiene reserva.</desc>
+  <rect width="1032" height="638" fill="#FFFFFF" />
+  <rect x="24" y="24" width="984" height="232" stroke="#18364D" fill="#FFFFFF" stroke-width="2.8" />
+  <rect x="24" y="24" width="984" height="64" stroke="#18364D" fill="#18364D" stroke-width="2.8" />
+  <text x="516.0" y="66.54" fill="#FFFFFF" font-size="31" font-family="Segoe UI, Arial, sans-serif" font-weight="700" text-anchor="middle">ServicioReservas</text>
+  <rect x="24" y="400" width="378" height="214" stroke="#066C71" fill="#FFFFFF" stroke-width="2.8" />
+  <rect x="24" y="400" width="378" height="64" stroke="#066C71" fill="#E7F6F5" stroke-width="2.8" />
+  <text x="213.0" y="442.54" fill="#18364D" font-size="31" font-family="Segoe UI, Arial, sans-serif" font-weight="700" text-anchor="middle">Bloque</text>
+  <rect x="630" y="435" width="378" height="144" stroke="#066C71" fill="#FFFFFF" stroke-width="2.8" />
+  <rect x="630" y="435" width="378" height="64" stroke="#066C71" fill="#E7F6F5" stroke-width="2.8" />
+  <text x="819.0" y="477.54" fill="#18364D" font-size="31" font-family="Segoe UI, Arial, sans-serif" font-weight="700" text-anchor="middle">Reserva</text>
+  <text x="49" y="133.18" fill="#132F45" font-size="27" font-family="Segoe UI, Arial, sans-serif" font-weight="400" text-anchor="start">+ <tspan font-weight="600">consultarDisponibilidad</tspan>() : Lista&lt;Bloque&gt;</text>
+  <text x="953.0" y="131.14" fill="#066C71" font-size="21" font-family="Segoe UI, Arial, sans-serif" font-weight="700" text-anchor="middle">RF01</text>
+  <text x="49" y="181.18" fill="#132F45" font-size="27" font-family="Segoe UI, Arial, sans-serif" font-weight="400" text-anchor="start">+ <tspan font-weight="600">reservar</tspan>(sala : String, hora : String, idEstudiante : String) : String</text>
+  <text x="953.0" y="179.14" fill="#066C71" font-size="21" font-family="Segoe UI, Arial, sans-serif" font-weight="700" text-anchor="middle">RF02</text>
+  <text x="49" y="229.18" fill="#132F45" font-size="27" font-family="Segoe UI, Arial, sans-serif" font-weight="400" text-anchor="start">+ <tspan font-weight="600">cancelar</tspan>(sala : String, hora : String, idEstudiante : String) : String</text>
+  <text x="953.0" y="227.14" fill="#066C71" font-size="21" font-family="Segoe UI, Arial, sans-serif" font-weight="700" text-anchor="middle">RF03</text>
+  <text x="52" y="504.18" fill="#132F45" font-size="27" font-family="Segoe UI, Arial, sans-serif" font-weight="400" text-anchor="start">+ sala : String</text>
+  <text x="52" y="548.18" fill="#132F45" font-size="27" font-family="Segoe UI, Arial, sans-serif" font-weight="400" text-anchor="start">+ hora : String</text>
+  <text x="52" y="592.18" fill="#132F45" font-size="27" font-family="Segoe UI, Arial, sans-serif" font-weight="400" text-anchor="start">+ /disponible : Boolean</text>
+  <text x="658" y="548.18" fill="#132F45" font-size="27" font-family="Segoe UI, Arial, sans-serif" font-weight="400" text-anchor="start">+ idEstudiante : String</text>
+  <line x1="213.0" y1="256" x2="213.0" y2="400" stroke="#334F61" stroke-width="2.8" />
+  <line x1="402" y1="507.0" x2="630" y2="507.0" stroke="#334F61" stroke-width="2.8" />
+  <text x="194.0" y="287.16" fill="#132F45" font-size="24" font-family="Segoe UI, Arial, sans-serif" font-weight="600" text-anchor="middle">1</text>
+  <text x="175.0" y="385.16" fill="#132F45" font-size="24" font-family="Segoe UI, Arial, sans-serif" font-weight="600" text-anchor="middle">1..*</text>
+  <text x="234" y="335.5" fill="#334F61" font-size="25" font-family="Segoe UI, Arial, sans-serif" font-weight="400" text-anchor="start">gestiona</text>
+  <text x="424.0" y="490.16" fill="#132F45" font-size="24" font-family="Segoe UI, Arial, sans-serif" font-weight="600" text-anchor="middle">1</text>
+  <text x="592.0" y="490.16" fill="#132F45" font-size="24" font-family="Segoe UI, Arial, sans-serif" font-weight="600" text-anchor="middle">0..1</text>
+  <text x="516.0" y="541.5" fill="#334F61" font-size="25" font-family="Segoe UI, Arial, sans-serif" font-weight="400" text-anchor="middle">tiene</text>
+</svg>

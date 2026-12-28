@@ -1,0 +1,31 @@
+# Archivos locales y credenciales
+.env
+.env.*
+*.pem
+*.key
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+*.zip
+
+# Python y C++
+__pycache__/
+*.py[cod]
+.venv/
+*.o
+*.obj
+*.exe
+/01_Codigo_fuente/server
+/01_Codigo_fuente/build/
+
+# Archivos auxiliares de LaTeX
+*.aux
+*.log
+*.out
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+*.toc
